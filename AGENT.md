@@ -37,23 +37,33 @@
 
 ---
 
-## Patterns gagnants (analysés sur 35+ posts, juin 2025–juin 2026)
+## Patterns gagnants (analytics LinkedIn, mars–juin 2026, 29 849 imp totales)
 
-### Performance par type de contenu
-| Type | Impressions moyennes | Commentaires | Stratégie |
-|------|---------------------|-------------|-----------|
-| Tech opinion / Contrarian | 5 000–17 000 | Moyen | Meilleur reach |
-| Parcours perso / Vulnérabilité | 3 000–9 000 | Élevé | Meilleur engagement |
-| Team announcements | 2 000–5 000 | Élevé (tags) | Marque employeur |
-| Case studies | 1 000–2 000 | Moyen | Crédibilité |
-| Cambodge / International | 1 000–2 500 | Moyen | Différenciation |
+### Audience (9 245 abonnés, juin 2026)
+- **52% Paris**, reste France + Cambodge + Barcelone
+- **Postes top** : fondateurs/co-fondateurs (16%), product managers, ingénieurs logiciel
+- **Secteurs** : Tech/IT (41%), consulting (6%), marketing/pub (10%), design (3%)
+- **Taille entreprise** : PME 2-50 employés (39%), solopreneurs (6%)
+- **Seniority** : Expérimenté (34%), Junior (19%), Owner/Director/CEO (30%)
+- → **Écrire pour des fondateurs/tech Paris qui gèrent des petites équipes**
+
+### Performance par type de contenu (données réelles)
+| Type | Exemple | Impressions | Interactions | Taux eng. | Priorité |
+|------|---------|------------|-------------|-----------|----------|
+| Storytelling perso | "15 ans de CMS" (13/05) | 1 405 | 64 | **4.6%** | ⭐ PRIORITÉ 1 |
+| Opinion contrarian | "Remote work" (28/05) | 2 394 | 65 | 2.7% | ⭐ PRIORITÉ 1 |
+| Annonce marquante | AmiLabs (30/03) | 10 914 | 40 | 0.37% | Reach only |
+| Communauté / French Tech | French Tech event (22/05) | 1 196 | 47 | 3.9% | Bon |
+| Code/dev avec angle perso | "Codé mon app en 2j" (03/06) | 939 | 26 | 2.8% | Bon |
+| Annonce event local | Meetup (09/06) | 140 | 1 | 0.7% | ❌ ÉVITER seul |
+| Portrait presse | Cambodge Mag (08/06) | 187 | 3 | 1.6% | Faible |
 
 ### Hooks qui performent le mieux
-1. **Question provocante** → "Pourquoi Apple rend volontairement ses iPhones... illisible ?" (17 472 imp)
-2. **Contrarian** → "La France n'est pas en retard sur l'IA." (10 918 imp)
-3. **Erreur admise** → "Je pensais qu'il suffisait de recruter des développeurs compétents." (9 220 imp)
+1. **Contrarian statement** → "On dit souvent que le travail en remote..." (2 394 imp, 65 interactions)
+2. **Story "pendant X ans"** → "Pendant 15 ans, j'ai testé presque tous les..." (1 405 imp, 64 interactions)
+3. **Trajet personnel** → "Il y a presque 3 ans, mon trajet quotidien..." (1 141 imp, 52 interactions)
 4. **Stat surprenante** → Chiffre inattendu en ouverture
-5. **Annonce team** → "Une nouvelle semaine = une nouvelle annonce." (4 649 imp)
+5. **Annonce team avec tags** → "Très content de rejoindre le board..." (1 494 imp, 35 interactions)
 
 ### Visuels par performance
 1. **Photo d'équipe** → Meilleur engagement social (tags + commentaires)
@@ -61,11 +71,21 @@
 3. **Visuel custom** avec texte overlay → Partages
 4. **Carrousel** → Bon pour case studies
 
-### Ce qui NE marche PAS
+### Ce qui NE marche PAS (données réelles)
 - Posts trop techniques sans angle personnel (<500 imp)
 - Posts sans visuel → sous-performent systématiquement
 - Posts trop longs sans structure claire
 - Repost d'articles sans valeur ajoutée
+- Annonces events locaux sans storytelling (<200 imp)
+- Portraits presse / remerciements sans valeur ajoutée (<200 imp)
+- **Longues pauses** → le creux mi-avril à mi-mai montre que l'audience décroche vite, maintenir la régularité
+
+### Sélection des sujets — règles de priorité
+1. **Storytelling perso + leçons d'agence** = meilleur ratio engagement → au moins 2/6 posts par semaine
+2. **Opinion contrarian sur tech/IA/outils** = meilleur reach → au moins 1/6 par semaine
+3. **Annonces team/communauté avec tags** = bon social proof → 1/6 max
+4. **Actualités tech avec angle personnel** → 1/6
+5. **ÉVITER** : showcases clients purs, events sans storytelling, posts techniques sans angle humain
 
 ---
 
